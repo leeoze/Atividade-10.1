@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Controle de Gastos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Controle de Gastos</h1>
+
+    <form id="expense-form">
+        <input type="text" id="description" placeholder="Descrição do gasto" required>
+
+        <input type="number" id="value" placeholder="Valor (R$)" min="0.01" step="0.01" required>
+
+        <select id="category" required>
+            <option value="">Selecione a categoria</option>
+            <option value="Alimentação">Alimentação</option>
+            <option value="Transporte">Transporte</option>
+            <option value="Lazer">Lazer</option>
+            <option value="Outros">Outros</option>
+        </select>
+
+        <button type="submit">Adicionar</button>
+    </form>
+
+    <h2>Gastos</h2>
+
+    <!-- Cabeçalho alinhado -->
+    <div class="expense-header">
+        <span>Descrição</span>
+        <span>Valor</span>
+        <span>Categoria</span>
+        <span>Ações</span>
+    </div>
+
+    <ul id="expense-list"></ul>
+
+    <h2>Total por Categoria</h2>
+    <ul id="totals"></ul>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
